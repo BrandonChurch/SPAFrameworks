@@ -6,7 +6,7 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "react-store-demo", "react-s
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "backend", "backend", "{9564EBCD-5C39-BD9F-3C42-F48B770F6247}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StoreAPI", "react-store-demo\backend\StoreAPI\StoreAPI.csproj", "{1FE9527F-71C8-07A9-AACC-B7B1355EF9AA}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StoreAPI", "backend\StoreAPI\StoreAPI.csproj", "{1FE9527F-71C8-07A9-AACC-B7B1355EF9AA}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
